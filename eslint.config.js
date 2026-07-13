@@ -32,6 +32,7 @@ export default [
       'unicorn/no-process-exit': 'off',
       'unicorn/no-new-array': 'off',
       'unicorn/no-array-reduce': 'off',
+      'unicorn/no-null': 'off',
       'import/order': ['error', {
         groups: [
           'builtin',      // Node.js standard modules
